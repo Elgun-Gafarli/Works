@@ -1,0 +1,214 @@
+body {
+      font-family: 'Netflix Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #000000;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    a { color: #e50914; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .netflix {
+      color: #e50914;
+      font-weight: bold;
+      width: 130px;
+      position: relative;
+      left: 100px;
+    }
+    .join{
+      background: transparent;
+      border: 1px solid #555;
+      color: #fff;
+      padding: 8px 14px;
+      cursor: pointer;
+      font-size: 16.5px;
+      font-weight: bold;
+      width: 133px;
+      height: 38px;
+      border-radius: 6px;
+    }
+    .signin{
+      background: #e50914;
+      border: none;
+      color: #fff;
+      padding: 8px 14px;
+      cursor: pointer;
+      font-size: 14.5px;
+      font-weight: bold;
+      width: 100px;
+      height: 38px;
+      border-radius: 6px;
+    }
+    .header {
+      background: #000;
+      padding: 16px 5%;
+      border-bottom: 1px solid #333;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #e50914;
+    }
+
+    .auth-buttons button {
+      background: transparent;
+      color: white;
+      border: 1px solid white;
+      padding: 8px 16px;
+      margin-left: 12px;
+      border-radius: 4px;
+      cursor: pointer;
+      position: relative;
+      right: 120px;
+    }
+
+    .auth-buttons .signin {
+      background: #e50914;
+      border-color: #e50914;
+    }
+
+    .main-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 32px 5%;
+      display: flex;
+      gap: 40px;
+    }
+
+    .content {
+      flex: 3;
+    }
+
+    .sidebar {
+      flex: 1;
+      min-width: 260px;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin: 0 0 24px;
+      font-weight: 500;
+      color: #000;
+    }
+
+    .intro-text {
+      margin: 24px 0;
+      font-size: 17px;
+      color: #000;
+    }
+
+    .section {
+      margin: 32px 0;
+    }
+
+    .label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 8px;
+      font-size: 15px;
+      color: #000;
+    }
+
+    .address {
+      font-size: 16px;
+      color: #000;
+    }
+
+    .country-selector {
+      margin: 24px 0 40px;
+    }
+
+    .country-selector label {
+      font-weight: bold;
+      margin-right: 12px;
+      color: #000;
+    }
+
+    select {
+      background: #f5f5f5;
+      color: #000;
+      border: 1px solid #ccc;
+      padding: 8px 12px;
+      border-radius: 4px;
+    }
+
+    .related {
+      background: #f8f8f8;
+      padding: 20px;
+      border-radius: 6px;
+      position: relative;
+      top: 200px;
+      left: 60px;
+    }
+
+    .related h3 {
+      margin-top: 0;
+      font-size: 20px;
+      border-bottom: 2px solid #e50914;
+      padding-bottom: 8px;
+      color: #000;
+    }
+
+    .related ul {
+      list-style: none;
+      padding: 0;
+      margin: 16px 0 0;
+    }
+
+    .related li {
+      margin: 12px 0;
+      font-size: 15px;
+    }
+
+    .feedback {
+      margin: 48px 0 24px;
+      text-align: left;
+      color: #000000;
+      font-weight: bold;
+
+    }
+    .feedback a {
+      text-decoration: underline;
+      color: #000;
+    }
+
+    .footer-help {
+      background: #000;
+      text-align: center;
+      padding: 32px;
+      border-top: 1px solid #333;
+    }
+
+    .footer-help p {
+      margin: 0 0 16px;
+      font-size: 18px;
+      color: #fff;
+     text-align: left;
+    }
+
+    .contact {
+      background: #ffffff;
+      color: rgb(0, 0, 0);
+      border: 1px solid black;
+      padding: 12px 32px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      text-align: left;
+      position: relative;
+      right:450px;
+      bottom: 53px;
+    }
+
+    @media (max-width: 900px) {
+      .main-container { flex-direction: column; }
+      .sidebar { order: -1; }
+    }

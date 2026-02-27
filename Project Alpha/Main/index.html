@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="header">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Logonetflix.png" class="logo">
+        <button class="signin">Sign In</button>
+    </header>
+    <section class="main1">
+        <div class="darker"></div>
+        <div class="middle">
+            <h1 id="word1">Unlimited movies, TV shows, and more</h1>
+            <p id="word2">Starts at EUR 7.99. Cancel anytime.</p>
+            <p id="word3">Ready to watch? Enter your email to create or restart your membership.</p>
+
+            <div class="box1">
+                <input id="input1" type="email" placeholder="Email address">
+                <button id="button1" onclick="getStarted()">Get Started ></button>
+            </div>
+        </div>
+    </section>
+    <button id="scrool"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" class="h-6 w-6 text-black" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M34.9 289.5l-22.2-22.2c-9.4-9.4-9.4-24.6 0-33.9L207 39c9.4-9.4 24.6-9.4 33.9 0l194.3 194.3c9.4 9.4 9.4 24.6 0 33.9L413 289.4c-9.5 9.5-25 9.3-34.3-.4L264 168.6V456c0 13.3-10.7 24-24 24h-32c-13.3 0-24-10.7-24-24V168.6L69.2 289.1c-9.3 9.8-24.8 10-34.3.4z"></path></svg></button>
+
+
+
+
+
+    <section class="trending">
+        <h2 class="word4">Trending Now</h2>
+        <div class="rows">
+          <div class="row-wrapper">
+            <button class="arrow left">‹</button>
+            <div class="row">
+
+<div class="detail-overlay" id="detailOverlay">
+  <div class="detail-panel">
+    <button class="detail-close" id="detailClose">&times;</button>
+
+    <div class="detail-hero" id="detailHero"></div>
+
+    <div class="detail-content">
+      <h1 id="detailTitle"></h1>
+      <div class="detail-meta" id="detailMeta"></div>
+      <p id="detailDesc"></p>
+      <div class="detail-cta">
+    <button class="detail-get-started">
+      Get Started
+      <span class="cta-arrow">›</span>
+    </button>
+  </div>
+</div>
+    </div>
+  </div>
+
+ 
+
+
+
+<div class="card" style="background-image:url(./images/Breaking\ Bad\ –\ Póster.jpeg)"
+  
+  data-title="Breaking Bad"
+  data-year="2013"
+  data-tags="18+ · Show · Thrillers · Tragedy · Crime · Dramas"
+  data-desc="A high school chemistry teacher dying of cancer teams with a former student to secure his family's future by manufacturing and selling crystal meth."
+  data-img="https://i.pinimg.com/736x/1f/5c/7d/1f5c7d28eb2ca8d5638a81f9d6417b2a.jpg">
+  <span class="rank">1</span>
+</div>
+
+<div class="card" style="background-image:url(./images/The\ Godfather\ movie\ poster.jpeg)"
+  
+  data-title="The Godfather"
+  data-year="1972"
+  data-tags="18+ · Gangster · Tragedy · Crime · Dramas · Epic"
+  data-desc="The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son."
+  data-img="https://wallpapers.com/images/hd/marlon-brando-the-godfather-poster-v288n2h2t3u85apc.jpg">
+  <span class="rank">2</span>
+</div>
+
+<div class="card" style="background-image:url(./images/Joe\ goldberg.png)"
+  
+  data-title="YOU"
+  data-year="2025"
+  data-tags="18+ · Fear · Thrillers · Obsession · Dark Romance · Dramas"
+  data-desc="A dangerously charming, obsessive man goes to extreme measures to insert himself into the lives of women who fascinate him."
+  data-img="https://occ-0-8407-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUxxV4g3WhKZOM0Vd4TTPw2isY4EX24egTYaT1nujBCvqJ3LLMhYjycxRIUk-h2JWgMfbXpz-1LI8ky2Jacm7tHOTQvmTIAJwrkm.jpg?r=99e">
+  <span class="rank">3</span>
+</div>
+
+<div class="card" style="background-image:url(https://occ-0-6194-2773.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABXkEYAJ3HkNVF6fUEMKnPf7aEl2G-N-4PUH0ckDltpVVIRn2bjj86nJexAQRGPyru-B1o0mw-X_YtBmMysSbbg7q0wSZqjQgJS7D4EYBaY7lhc3Kf4Rz6ST2zQVdIybAGWuL.webp?r=d59)"
+  
+  data-title="The Great Flood"
+  data-year="2025"
+  data-tags="16+ · Movie · Action · Sci-Fi · Dramas"
+  data-desc="When a raging flood traps a researcher and her young son, a call to a crucial mission puts their escape — and the future of humanity — on the line."
+  data-img="https://occ-0-6194-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXBNlFHJp7Y57x3e2DLwWIDK6TwsVzN04L7c9LRZP9_qcBSKZrnZlzYuPcm0vtlRvsb-M4BLBezRRyAN0Ldvftk5GyhZ0F66pzuN.webp?r=94c">
+  <span class="rank">4</span>
+
+</div>
+
+<div class="card" style="background-image:url(./images/The\ Maze\ Runner\ -\ Apple\ TV.jpeg)"
+  
+  data-title="The Maze Runner"
+  data-year="2014"
+  data-tags="16+ · Mystery · Dystopian Sci-Fi · Action · Survival"
+  data-desc="Thomas is deposited in a community of boys after his memory is erased, soon learning they're all trapped in a maze that will require him to join forces with fellow runners for a shot at escape."
+  data-img="https://i.pinimg.com/1200x/fa/2e/e3/fa2ee37fffad9339e8c34455af816484.jpg">
+  <span class="rank">5</span>
+
+</div>
+
+
+
+<div class="card" style="background-image:url(./images/Fight\ club.jpeg)"
+  
+  data-title="Fight Club"
+  data-year="1999"
+  data-tags="18+ · Thrillers · Dark Comedy · Crime"
+  data-desc="A disillusioned office worker finds an outlet for his pent-up feelings when he and mysterious new pal Tyler Durden start a violent underground society."
+  data-img="https://images2.alphacoders.com/139/thumb-1920-1399244.jpg">
+  <span class="rank">6</span>
+</div>
+
+
+<div class="card" style="background-image:url(https://occ-0-6194-2773.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABQzXaGfD-AkdJYI8dTxdVCMHaEKLuB-za_6PRMt6qN8GzCNxzT0rP-njK5RM5nQ3hbyrteXaLslVDxXEs1zhhwV0xq6-piKQwFUOrrkuwBr-omC8vt0Nhx1PCYt1jgkRHmyY.webp?r=3f5)"
+  
+  data-title="La Casa de Papel"
+  data-year="2021"
+  data-tags="18+ · Show · Thrillers · Heist · Dramas"
+  data-desc="Eight thieves take hostages and lock themselves in the Royal Mint of Spain as a criminal mastermind manipulates the police to carry out his plan."
+  data-img="https://wallpapercave.com/wp/wp6126886.jpg">
+  <span class="rank">7</span>
+</div>
+
+<div class="card" style="background-image:url(./images/Prison\ Break.jpeg)"
+  
+  data-title="Prison Break"
+  data-year="2017"
+  data-tags="18+ · Action · Thrillers · Crime · Mystery"
+  data-desc="A structural engineer installs himself in a prison he helped design, in order to save his falsely accused brother from a death sentence by breaking them out from the inside."
+  data-img="https://wallpapercat.com/w/full/1/4/8/1854537-1920x1080-desktop-full-hd-prison-break-tv-series-wallpaper-photo.jpg">
+  <span class="rank">8</span>
+</div>
+
+<div class="card" style="background-image:url(./images/Oppenheimer\ Poster.jpeg)"
+  
+  data-title="Oppenheimer"
+  data-year="2023"
+  data-tags="18+ · Docudrama · Epic · History · Biography · Dramas"
+  data-desc="A dramatization of the life story of J. Robert Oppenheimer, the physicist who had a large hand in the development of the atomic bombs that brought an end to World War II."
+  data-img="https://preview.redd.it/oppenheimer-3840x2160-v0-asj6tyr4ixnc1.png?width=640&crop=smart&auto=webp&s=b56c57579dcbe1829bcdf8853927855605845b81">
+  <span class="rank">9</span>
+</div>
+
+<div class="card" style="background-image:url(https://occ-0-6194-2773.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABVxxeVKNwzMX14jcTjOsFMR3XzaaEqJc_SAtHCokNcCK52_AtELDr4bKjQ9TIhQ56XYfYi-oJCgsJCO63FqjHhhgFaaWQ1djq46t8z9bmN-LPEsTW3Z3tESFLCWOti-iC2VT.webp?r=77e)"
+  
+  data-title="Emily In Paris"
+  data-year="2025"
+  data-tags="18+ · Show · Comedies · Romance · Dramas"
+  data-desc="New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris."
+  data-img="https://occ-0-6194-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABepK_4JmhEhV5dbjzbPuv-_2SHdWM3j54flXmZz85kSmZ-MtwhRbRrQ14bQ88wwSVzb6fx0NJBfE6IXcOiGDC6_GMD4usRzoJDkf.webp?r=36f">
+  <span class="rank">10</span>
+
+</div>
+
+<div class="card" style="background-image:url(./images/dexter.jpeg)"
+  
+  data-title="Dexter"
+  data-year="2013"
+  data-tags="18+ · Fear · Thrillers · Obsession · Anxiety"
+  data-desc="By day, mild-mannered Dexter is a blood spatter analyst for the Miami police. But at night, he is a serial killer who only targets other murderers."
+  data-img="https://c4.wallpaperflare.com/wallpaper/73/729/122/dexter-dexter-morgan-michael-c-hall-wallpaper-preview.jpg">
+  <span class="rank">11</span>
+</div>
+
+<div class="card" style="background-image:url(https://occ-0-6194-2773.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABXMlNt8lRlEH5nkoYUHkzaYFsKJJvQq-3wQ4-DyYWQmKlxu9qrynyD5cNZEHPowiQL9IPEPbTSBM9B-id8nR8QPVfL1P_CQjPOqe5ZsDbekwH5AVJbhS3v4gSBXhZb4qdcE6.webp?r=e8a)"
+  
+  data-title="Stranger Things"
+  data-year="2025"
+  data-tags="16+ · Show · Horror · Sci-Fi · Dramas"
+  data-desc="When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces and one strange little girl."
+  data-img="https://occ-0-6194-2774.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYUb9q9pVzg8OP9yYNu3lFmOd6uVwSuNDaiadxsbIjc877miNidgsxInM8_oekXHhO4kvna5FBFG59XarPTHHtwuz4zbqLHDA7H2.jpg?r=7ff">
+  <span class="rank">12</span>
+</div>
+
+<div class="card" style="background-image:url(https://occ-0-6194-2773.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABaW57jWqw0Gs9gqgmW816THwyNfPqphIiruQRFy9KXtt9PTPJpB4kzDKriPcpNjPKCj0itu1Yfjl-CR8rGEokBHPKE4O9lZQHXHRRpUHEelwoKk8lOf4gqlws-HnR2iZeSk4.webp?r=609)"
+  
+  data-title="Squid Game"
+  data-year="2025"
+  data-tags="18+ · Show · Thrillers · Dramas"
+  data-desc="Hundreds of cash-strapped players accept a strange invitation to compete in children's games. Inside, a tempting prize awaits — with deadly high stakes."
+  data-img="https://images6.alphacoders.com/119/thumb-1920-1191374.jpg">
+  <span class="rank">13</span>
+</div>
+
+<div class="card" style="background-image:url(./images/Game\ of\ Thrones.jpeg)"
+  
+  data-title="Game of Thrones"
+  data-year="2019"
+  data-tags="18+ · Dark Fantasy · Adventure · Tragedy · Epic · Action"
+  data-desc="Nine noble families fight for control over the lands of Westeros, while an ancient enemy returns after being dormant for millennia."
+  data-img="https://wallpapers.com/images/hd/iron-throne-of-game-of-thrones-nf79q124fikj37px.jpg">
+  <span class="rank">14</span>
+</div>
+
+<div class="card" style="background-image:url(https://occ-0-6194-2773.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABdN_bIOlvcPmuNg-8zb6yTEGzWwTEl5TQHxSGXeZYUZXD42PmzgOxe4XxfNs_FNWoKHZPwui2ZNbFkP6lW-cWNj7co2EHiAmQpBfdP3ty0noShRvad3MK4TOglaMWfLT3uCz.webp?r=c90)"
+  
+  data-title="Bridgerton"
+  data-year="2026"
+  data-tags="18+ · Show · Romance · Dramas"
+  data-desc="In a new tale from the ton, eternal bachelor Benedict Bridgerton finally meets his match: a captivating lady's maid in disguise at a masquerade ball."
+  data-img="https://occ-0-6194-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABenSwXTvUEbI0j8_3j7tzFczeboZb-pt5syoLXU85pLubMtOXSWZdDDZuQpaU5vW7x391RFEfAljf6-hM7bqYVWgxJdryaDMVesx.webp?r=47e">
+  <span class="rank">15</span>
+
+</div>
+
+
+  </div>
+  <button class="arrow right">›</button>
+      </div>
+
+
+
+
+  </div>
+    </div>
+    </section>
+    <section class="reasons">
+  <h2>More Reasons to Join</h2>
+
+  <div class="reasons-grid">
+    <div class="reason-card">
+      <h3>Enjoy on your TV</h3>
+      <p>
+        Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV,
+        Blu-ray players, and more.
+      </p>
+      <span class="icon tv"></span>
+    </div>
+
+    <div class="reason-card">
+      <h3>Download your shows to watch offline</h3>
+      <p>
+        Save your favorites easily and always have something to watch.
+      </p>
+      <span class="icon download"></span>
+    </div>
+
+    <div class="reason-card">
+      <h3>Watch everywhere</h3>
+      <p>
+        Stream unlimited movies and TV shows on your phone, tablet,
+        laptop, and TV.
+      </p>
+      <span class="icon watch"></span>
+    </div>
+
+    <div class="reason-card">
+      <h3>Create profiles for kids</h3>
+      <p>
+        Send kids on adventures with their favorite characters in a
+        space made just for them — free with your membership.
+      </p>
+      <span class="icon kids"></span>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      What is Netflix?
+      <span class="icon">+</span>
+    </button>
+    <div class="faq-answer">
+      <p>
+        Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more on thousands of internet-connected devices.
+      </p>
+      <p>
+        You can watch as much as you want, whenever you want without a single commercial – all for one low monthly price. There's always something new to discover and new TV shows and movies are added every week!
+      </p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      How much does Netflix cost?
+      <span class="icon">+</span>
+    </button>
+    <div class="faq-answer">
+      <p>
+        Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from EUR 7.99 to EUR 11.99/month (pre-tax).
+      </p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      Where can I watch?
+      <span class="icon">+</span>
+    </button>
+    <div class="faq-answer">
+      <p>
+        Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at netflix.com from your personal computer or on any internet-connected device that offers the Netflix app, including smart TVs, smartphones, tablets, streaming media players and game consoles.
+      </p>
+      <p>
+        You can also download your favorite shows with the iOS or Android app. Use downloads to watch while you're on the go and without an internet connection. Take Netflix with you anywhere.
+      </p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      How do I cancel?
+      <span class="icon">+</span>
+    </button>
+    <div class="faq-answer">
+      <p>
+        Netflix is flexible. You can easily cancel your account online in two clicks. There are no cancellation fees – start or stop your account anytime.
+      </p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      What can I watch on Netflix?
+      <span class="icon">+</span>
+    </button>
+    <div class="faq-answer">
+      <p>
+        Netflix has an extensive library of feature films, documentaries, TV shows, anime, award-winning Netflix originals, and more. Watch as much as you want, anytime you want.
+      </p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      Is Netflix good for kids?
+      <span class="icon">+</span>
+    </button>
+    <div class="faq-answer">
+      <p>
+        The Netflix Kids experience is included in your membership to give parents control while kids enjoy family-friendly TV shows and movies in their own space.
+      </p>
+      <p>
+        Kids profiles come with PIN-protected parental controls that let you restrict the maturity rating of content kids can watch and block specific titles you don’t want kids to see.
+      </p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      Why am I seeing this language?
+      <span class="icon">+</span>
+    </button>
+    <div class="faq-answer">
+      <p>
+        Your browser preferences determine the language shown here.
+      </p>
+    </div>
+  </div>
+
+</section>
+
+
+
+<footer class="footer">
+  <p class="footer-top">
+    Ready to watch? Enter your email to create or restart your membership.
+  </p>
+
+  <div class="footer-form">
+    <input id="input2" type="email" placeholder="Email address">
+    <button id="button2">
+      Get Started
+      <span>›</span>
+    </button>
+  </div>
+
+  <p class="footer-contact">
+    Questions? <a style="color: blue;" href="#">Contact us.</a>
+  </p>
+
+  <div class="footer-links">
+    <ul>
+      <li><a class="none" href="#">FAQ</a></li>
+      <li><a class="none" href="#">Investor Relations</a></li>
+      <li><a class="none" href="#">Privacy</a></li>
+      <li><a id="test" href="#">Speed Test</a></li>
+    </ul>
+
+    <ul>
+      <li><a id="help" href="#">Help Center</a></li>
+      <li><a class="none" href="#">Jobs</a></li>
+      <li><a class="none" href="#">Cookie Preferences</a></li>
+      <li><a id="notice" href="#">Legal Notices</a></li>
+    </ul>
+
+    <ul>
+      <li><a id="acc" href="#">Account</a></li>
+      <li><a class="none" href="#">Ways to Watch</a></li>
+      <li><a id="info" href="#">Corporate Information</a></li>
+      <li><a class="none" href="#">Only on Netflix</a></li>
+    </ul>
+
+    <ul>
+      <li><a class="none" href="#">Media Center</a></li>
+      <li><a class="none" href="#">Terms of Use</a></li>
+      <li><a id="contact" href="#">Contact Us</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-bottom">
+    <select>
+      <option>English</option>
+      <option>Azərbaycan</option>
+    </select>
+
+    <p class="footer-country">Netflix Azerbaijan</p>
+    <p class="footer-note">
+      This page is protected by Google reCAPTCHA to ensure you're not a bot.
+      <a href="#">Learn more.</a>
+    </p>
+  </div>
+</footer>
+
+    <script src="./main.js"></script>
+</body>
+</html>
